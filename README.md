@@ -73,9 +73,9 @@ Full interactive documentation & playground: **[https://jikan.aarecords.tech](ht
 
 ## Need Semantic Search, Episode/Scene Lookup, or Lore RAG?
 Jikan v4 is built for structured **MyAnimeList metadata & keyword lookup**. If you need:
-- **Semantic Plot & Memory Search** across **148,127** anime, manga, light novels, visual novels, manhwa, and manhua
-- **Second-Exact Episode & Scene Retrieval** across **118,513 episodes** and **869,826 timestamped scenes** (`97.6%` In-Show Recall@10)
-- **Vibe & Multi-Seed Recommendations** (`40% Story + 40% Vibes + 20% Strengths`)
+- **Semantic Plot & Memory Search** across **171,824** anime, manga, manhwa, manhua, light novels, and visual novels (`/v2/search`)
+- **Second-Exact Episode, Arc & Chapter Lore Retrieval** across **113,189 anime episodes**, **834,198 timestamped scenes**, **10,546 story arcs**, and **81,721 manga/manhwa/manhua chapter lore entries**
+- **Multi-Seed Recommendations & Grounded Lore RAG** (plus MCP server at `https://mcp.aarecords.tech/sse`)
 
 Check out **[Anime Akashic Records (aarecords.tech)](https://aarecords.tech)**!
 
